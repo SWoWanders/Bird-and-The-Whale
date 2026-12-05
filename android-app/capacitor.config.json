@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.birdandthewhale",
+  "appName": "The Bird & The Whale",
+  "webDir": "www",
+  "backgroundColor": "#0D0D0C",
+  "android": {
+    "allowMixedContent": false
+  }
+}
